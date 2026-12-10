@@ -8,7 +8,6 @@
 
 **Apigee TokenWatch** is a multi-runtime AI API Gateway, MCP Discovery Hub, and hierarchical FinOps governance platform built on **Google Cloud Apigee X**, **Vertex AI**, **Cloud Run**, and **Dual Cloud Firestore**. It supports **Terraform Infrastructure-as-Code** (`terraform/`) as well as **step-by-step deployment scripts** (`scripts/`).
 
-![TokenWatch Production Architecture (Terraform IaC)]
 <img width="3200" height="1880" alt="image" src="https://github.com/user-attachments/assets/684e3f19-bb8e-4dba-bed5-9d559e4037d4" />
 
 > Detailed architecture & policy diagram: [`docs/tokenwatch_tf_architecture.png`](docs/tokenwatch_tf_architecture.png) · Functional proxy pipeline: [`docs/tokenwatch_functional_proxy_view.png`](docs/tokenwatch_functional_proxy_view.png)
