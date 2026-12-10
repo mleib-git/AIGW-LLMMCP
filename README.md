@@ -9,8 +9,6 @@
 
 Declarative **Infrastructure-as-Code (Terraform)** distribution of **Apigee TokenWatch** — a multi-runtime AI API Gateway, 2-OAS MCP Discovery Hub, and hierarchical FinOps governance platform built on **Google Cloud Apigee X**, **Vertex AI**, **Cloud Run v2**, and **Dual Cloud Firestore**.
 
-Proxy bundles (`*.zip`) are templated, compiled, and packaged dynamically at `terraform apply` time into `terraform/.build/` via `hashicorp/archive` and `hashicorp/local` — **zero prebuilt archives or GCP client keys are stored in Git**.
-
 
 <img width="3200" height="1880" alt="image" src="https://github.com/user-attachments/assets/684e3f19-bb8e-4dba-bed5-9d559e4037d4" />
 
