@@ -39,7 +39,6 @@
 1. A **Google Cloud Project** with **Apigee X** provisioned, an active environment (e.g., `default-dev`, `eval`, `prod`), and an HTTPS ingress hostname (`<YOUR_APIGEE_HOST>`).
 2. CLI tools installed locally or in Cloud Shell:
    - Option A (Terraform): `terraform >= 1.6.0`, `gcloud`, `python3`
-   - Option B (Scripts): `gcloud >= 450.0.0`, `curl`, `jq`, `zip`, `python3`
 3. Deployer IAM permissions: `roles/apigee.admin`, `roles/datastore.owner`, `roles/iam.serviceAccountAdmin`, `roles/resourcemanager.projectIamAdmin`, `roles/run.admin`, `roles/cloudbuild.builds.editor` (plus `roles/aiplatform.admin` if enabling Vector Search).
 
 ---
