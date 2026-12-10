@@ -1,4 +1,4 @@
-# Apigee TokenWatch (Terraform Edition) — Multi-Model AI Gateway, MCP Discovery & FinOps Cockpit
+# Apigee TokeNization (Terraform Edition) — Multi-Model AI Gateway, MCP Discovery & FinOps Cockpit
 
 [![Terraform](https://img.shields.io/badge/Terraform-%3E%3D1.6.0-844FBA?logo=terraform&logoColor=white)](https://developer.hashicorp.com/terraform)
 [![Google Cloud](https://img.shields.io/badge/Google_Cloud-Apigee_X-4285F4?logo=googlecloud&logoColor=white)](https://cloud.google.com/apigee)
