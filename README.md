@@ -2,7 +2,9 @@
 
 Enterprise AI Gateway, MCP Discovery, and FinOps Cockpit for **Google Cloud Apigee X**, deployed with **Terraform**.
 
-![TokenWatch Production Architecture (Terraform IaC)](docs/tokenwatch_tf_architecture.png)
+![TokenWatch Production Architecture (Terraform IaC)]
+<img width="3200" height="1880" alt="image" src="https://github.com/user-attachments/assets/684e3f19-bb8e-4dba-bed5-9d559e4037d4" />
+
 
 ## What Gets Deployed
 
